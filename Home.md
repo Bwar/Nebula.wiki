@@ -1,13 +1,11 @@
 Welcome to the Nebula wiki!
 # Nebula : An event driven asynchronous C++ framework
-[![Author](https://img.shields.io/badge/author-@Bwar-blue.svg?style=flat)](cqc@vip.qq.com)  ![Platform](https://img.shields.io/badge/platform-Linux-green.svg?style=flat) [![License](https://img.shields.io/badge/license-New%20BSD-yellow.svg?style=flat)](LICENSE)<br/>
 
-Nebula is a BSD licensed, proto3-protocol event driven asynchronous c++ framework, it support multiple  protocol like protobuf, http, websocket. A high performance of distributed service clusters can be  easily constructed using Nebula.
-    
-## Depend on
-   * [protobuf](https://github.com/google/protobuf)
-   * [libev](http://software.schmorp.de/pkg/libev.html) or [libev](https://github.com/kindy/libev)
-   * [hiredis](https://github.com/redis/hiredis)
-   * [crypto++](http://www.cryptopp.com)
-   * [http_parse](https://github.com/nodejs/http-parser) integrate into Nebula/src/util/http 
-   * [cjson](https://github.com/DaveGamble/cJSON) integrate into Nebula/src/util/json
+## Overview 
+
+Nebula is an event-driven TCP protocol network framework developed in C++ language. It supports multiple application layer communication protocols including proto3, http, https, and websocket. The purpose of developing the Nebula framework is to provide a fast and high-performance distributed service cluster based on C++.
+
+Nebula can be used as a single high-performance TCP server, but building a cluster based on Nebula can truly reflect its value. In order to quickly build distributed service clusters, Nebula Bootstrap cluster solutions including various types of services have been developed. For details on NebulaBootstrap, please refer to [NebulaBootstrap](https://github.com/Bwar/NebulaBootstrap).
+
+
+
