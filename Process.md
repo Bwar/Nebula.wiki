@@ -1,1 +1,1 @@
-![nebula process](https://github.com/Bwar/Nebula/wiki/image/nebula_process.png)
+![nebula process](/image/nebula_process.png)
