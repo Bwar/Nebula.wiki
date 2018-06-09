@@ -1,4 +1,4 @@
-* [Home](wiki)
+* [Home](Home)
 * [Getting Started](Getting-Started)
 * [How It Works](https://github.com/Bwar/Nebula/wiki/How-It-Works)
   - [Process Model](https://github.com/Bwar/Nebula/wiki/Process-Model)
