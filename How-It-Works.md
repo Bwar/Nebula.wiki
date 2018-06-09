@@ -1,5 +1,7 @@
 * [Process Model](Process-Model)
 * [Labor](Labor)
+  - [Manager](Manager)
+  - [Worker](Worker)
 * [Actor](Actor)
   - [Cmd](Cmd)
   - [Module](Module)
