@@ -1,5 +1,5 @@
-Nebula在centos6.5（需升级binutils到2.22之后版本）和centos7.4上用gcc6.4编译通过，并且使用[Travis CI](https://travis-ci.org/Bwar/Nebula)构建通过。构建脚本见[Nebula/.travis.yml](https://github.com/Bwar/Nebula/blob/master/.travis.yml)。如果想在本机上完成开始构建，把下面代码拷贝并执行即可：
-`
+Nebula was builded passing with gcc6.4 on centos6.5(upgrade binutils to 2.22 or later) and centos7.4, and build passing with [Travis CI](https://travis-ci.org/Bwar/Nebula). See [Nebula/.travis.yml](https://github.com/Bwar/Nebula/blob/master/.travis.yml) for a build script. If you want to complete the build on your local machine, copy and execute the following code:
+```bash
 mkdir BuildNebula
 cd BuildNebula
 export WORK_PATH=\`pwd\`
@@ -44,5 +44,5 @@ cd Nebula/proto
 ${WORK_PATH}/NebulaDepend/bin/protoc *.proto --cpp_out=../src/pb
 cd ../src
 make
-`
-编译完成后得到libnebula.so，即可基于nebula框架开发服务。基于Nebula搭建集群能更快地开始测试和应用。
+```
+Get libnebula.so after compiling and you can develop services based on the nebula framework. Building a cluster based on Nebula can start testing and application faster.
