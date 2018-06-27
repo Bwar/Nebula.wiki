@@ -2,7 +2,6 @@
 * [Getting Started](Getting-Started)
 * [Hello Nebula](Hello-Nebula)
 * [How It Works](How-It-Works)
-  - [Process Model](Process-Model)
   - [Labor](Labor)
     - [Manager](Manager)
     - [Worker](Worker)
