@@ -1,0 +1,1 @@
+&emsp;&emsp;Labor类是进程管理者，自身为虚基类，其派生类Manager负责管理进程，Worker负责工作进程。
