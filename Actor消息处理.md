@@ -3,5 +3,5 @@
 IoC网络框架，开发者只需熟悉Actor相关的类无须对了解整个框架即可开发出分布式服务，对应用开发者而言开发更高效，这是Proactor模
 式的Nebula框架跟许多其他网络框架不太一样的地方。
 
-![nebula actor](image/nebula_actor.png)
+![nebula actor](images/nebula_actor.png)
 

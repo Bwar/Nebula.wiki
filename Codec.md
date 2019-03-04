@@ -1,1 +1,1 @@
-![nebula codec](image/nebula_codec.png)
+![nebula codec](images/nebula_codec.png)
