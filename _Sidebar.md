@@ -1,5 +1,3 @@
-* [Home](Home)
-* [Getting Started](Getting-Started)
 * [Hello Nebula](Hello-Nebula)
 * [How It Works](How-It-Works)
   - [Labor](Labor)
